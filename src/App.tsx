@@ -64,9 +64,17 @@ export default function App() {
             <span className="text-sm font-700 text-orange-600 tracking-wide uppercase">learnypie.com</span>
           </div>
 
-          <h1 className="text-5xl sm:text-6xl font-black text-gray-800 leading-tight mb-4">
-            Learn<span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-rose-500">Y</span>Pie
-          </h1>
+          <div className="flex justify-center items-center gap-3 mb-4">
+            <h1 className="text-5xl sm:text-6xl font-black text-gray-800 leading-tight">
+              Learn<span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-rose-500">Y</span>Pie
+            </h1>
+            {/* LOGO — remove this block to remove the logo */}
+            <img
+              src="/logo_hub.png"
+              alt="LearnYPie logo"
+              className="w-12 h-12 sm:w-14 sm:h-14 object-contain"
+            />
+          </div>
 
           <p className="text-lg sm:text-xl text-gray-500 font-semibold max-w-md mx-auto leading-relaxed">
             All your language learning tools — in one place 🎉
