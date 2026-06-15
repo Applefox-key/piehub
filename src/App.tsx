@@ -5,7 +5,7 @@ const projects = [
   {
     title: 'FlashMinds',
     subtitle: 'Flashcards',
-    description: 'Learn words with smart flashcards. Spaced repetition helps you remember them forever.',
+    description: 'Memorize anything — vocabulary, facts, concepts. Smart spaced repetition makes it stick.',
     href: 'https://flashcards.learnypie.com',
     emoji: '🃏',
     gradient: 'from-violet-400 to-purple-500',
@@ -17,7 +17,7 @@ const projects = [
   {
     title: 'Phrasely',
     subtitle: '90-Second Method',
-    description: 'Learn phrases in 90 seconds a day. Short sessions, massive progress.',
+    description: 'Memorize anything in just 90 seconds — total. A few spaced reads spread over days, and it\'s yours forever.',
     href: 'https://phrasely.learnypie.com',
     emoji: '⏱️',
     gradient: 'from-rose-400 to-pink-500',
@@ -29,7 +29,7 @@ const projects = [
   {
     title: 'Tracker',
     subtitle: 'Progress Tracker',
-    description: 'Track your language learning journey. See your growth every single day.',
+    description: 'Track your learning progress. See how far you\'ve come, one session at a time.',
     href: 'https://tracker.learnypie.com',
     emoji: '📈',
     gradient: 'from-emerald-400 to-teal-500',
@@ -77,7 +77,7 @@ export default function App() {
           </div>
 
           <p className="text-lg sm:text-xl text-gray-500 font-semibold max-w-md mx-auto leading-relaxed">
-            All your language learning tools — in one place 🎉
+            All your learning tools — in one place 🎉
           </p>
         </header>
 
